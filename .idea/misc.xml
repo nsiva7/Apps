@@ -4,4 +4,7 @@
     <option name="develocityGradlePluginVersionSet" value="true" />
     <option name="develocityGradlePluginVersion" value="4.2" />
   </component>
+  <component name="ProjectRootManager">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
 </project>
